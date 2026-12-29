@@ -6,7 +6,7 @@ from PyQt5.QtWidgets import QGraphicsDropShadowEffect
 BASE_DIR = Path(__file__).resolve().parent
 ASSETS_DIR = BASE_DIR / "assets"
 LOGO_PATH = ASSETS_DIR / "hcmute.jpg"
-BACKGROUND = ASSETS_DIR / "maxresdefault.jpg"
+BACKGROUND = ASSETS_DIR / "background.jpeg"
 
 # ===== BẢNG MÀU: XANH TRẮNG HIỆN ĐẠI =====
 COLORS = {
